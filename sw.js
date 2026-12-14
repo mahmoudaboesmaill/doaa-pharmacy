@@ -1,18 +1,18 @@
 "use strict";
 
-const CACHE_NAME = "doaa-pharmacy-v5.1";
+const CACHE_NAME = "doaa-pharmacy-v5.2";
 const PRECACHE_URLS = [
   "./",
   "./index.html",
   "./contact.html",
   "./payment.html",
-  "./style.css?v=5.1",
-  "./settings.js?v=5.1",
-  "./site-common.js?v=5.1",
-  "./index.js?v=5.1",
-  "./contact.js?v=5.1",
-  "./payment.js?v=5.1",
-  "./analytics.js?v=5.1",
+  "./style.css?v=5.2",
+  "./settings.js?v=5.2",
+  "./site-common.js?v=5.2",
+  "./index.js?v=5.2",
+  "./contact.js?v=5.2",
+  "./payment.js?v=5.2",
+  "./analytics.js?v=5.2",
   "./manifest.json",
   "./logo.webp",
   "./instapay_logo.webp",
