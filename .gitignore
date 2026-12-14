@@ -9,6 +9,7 @@ Thumbs.db
 Desktop.ini
 
 # Local print templates
+print/
 door_sticker_print/
 nfc_stand_v2.html
 nfc_stand_social_v2.html

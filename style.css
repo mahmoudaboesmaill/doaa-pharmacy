@@ -21,7 +21,7 @@
   --brand-navy-dark: #07172b;
   --brand-navy-light: #163e6e;
   --brand-cyan: #00a8cc;
-  --brand-cyan-dark: #0077b6;
+  --brand-cyan-dark: #006da6;
   --brand-cyan-light: #e4f7fa;
   --brand-teal: #1098ad;
   --accent-red: #c02648;
@@ -64,6 +64,13 @@ body {
 
 button {
   font-family: inherit;
+}
+
+a:focus-visible,
+button:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--brand-cyan);
+  outline-offset: 2px;
 }
 
 .wrap {
@@ -243,6 +250,7 @@ h1 {
   flex: 1;
 }
 
+.rx-text h2,
 .rx-text h3 {
   margin: 0;
   font-size: 16.5px;
@@ -629,7 +637,7 @@ h1 {
 
 .btn-copy.copied {
   background: #ecfdf5;
-  color: #059669;
+  color: #047857;
   border-color: #a7f3d0;
 }
 
@@ -924,6 +932,7 @@ h1 {
     height: 42px;
     border-radius: 13px;
   }
+  .rx-text h2,
   .rx-text h3 {
     font-size: 14px;
   }
@@ -1023,6 +1032,7 @@ h1 {
   .portal-text h2 {
     font-size: 15.5px;
   }
+  .rx-text h2,
   .rx-text h3 {
     font-size: 15px;
   }
@@ -1644,12 +1654,12 @@ h1 {
   }
 
   .btn-app {
-    background: #0284c7;
+    background: #0369a1;
   }
 
   @media (hover: hover) and (pointer: fine) {
     .btn-app:hover {
-      background: #0ea5e9;
+      background: #0284c7;
     }
   }
 
@@ -1682,6 +1692,41 @@ h1 {
   .toast {
     background: #163354;
     border-color: rgba(125, 211, 252, 0.25);
+  }
+}
+
+/* =========================================
+   احترام تفضيل تقليل الحركة (Reduced Motion)
+   ========================================= */
+@media (prefers-reduced-motion: reduce) {
+  .pulse-dot {
+    animation: none;
+  }
+
+  .logo-wrap,
+  .hero-home-link,
+  .rx-banner,
+  .tile,
+  .tile-icon-wrap,
+  .btn-directions,
+  .payment-card,
+  .account-box,
+  .btn,
+  .portal-card,
+  .portal-card::before,
+  .quick-btn,
+  .wa-topic-pill,
+  .review-card,
+  .toast {
+    transition: none;
+  }
+
+  .toast {
+    transform: translateX(-50%);
+  }
+
+  .toast.show {
+    transform: translateX(-50%);
   }
 }
 

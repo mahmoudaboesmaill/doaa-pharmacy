@@ -8,5 +8,9 @@ const prescriptionMessage =
 
 SITE.configureWhatsappLink(document.getElementById("rxBtn"), prescriptionMessage);
 SITE.configureWhatsappLink(document.getElementById("quickWa"));
-document.getElementById("quickCall").href = `tel:${SITE.toE164(PHARMACY.phone)}`;
-document.getElementById("quickMap").href = PHARMACY.mapsUrl;
+
+const quickCall = document.getElementById("quickCall");
+if (quickCall) quickCall.href = `tel:${SITE.toE164(PHARMACY.phone)}`;
+
+const quickMap = document.getElementById("quickMap");
+if (quickMap) quickMap.href = PHARMACY.mapsUrl;
